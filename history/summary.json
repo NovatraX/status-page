@@ -4,16 +4,16 @@
     "url": "https://novatra.in",
     "icon": "https://icons.duckduckgo.com/ip3/novatra.in.ico",
     "slug": "novatra",
-    "status": "down",
-    "uptime": "96.42%",
-    "uptimeDay": "84.14%",
+    "status": "up",
+    "uptime": "96.39%",
+    "uptimeDay": "64.90%",
     "uptimeWeek": "77.17%",
-    "uptimeMonth": "72.54%",
-    "uptimeYear": "94.72%",
+    "uptimeMonth": "71.82%",
+    "uptimeYear": "94.66%",
     "time": 1386,
-    "timeDay": 1647,
-    "timeWeek": 1642,
-    "timeMonth": 3184,
+    "timeDay": 1495,
+    "timeWeek": 1608,
+    "timeMonth": 3080,
     "timeYear": 1540,
     "dailyMinutesDown": {
       "2026-03-25": 62,
@@ -65,8 +65,9 @@
       "2026-12-24": 161,
       "2026-12-26": 1177,
       "2026-12-25": 425,
-      "2026-12-30": 194,
-      "2026-12-29": 34
+      "2026-12-30": 505,
+      "2026-12-29": 34,
+      "2026-12-31": 6
     }
   }
 ]
